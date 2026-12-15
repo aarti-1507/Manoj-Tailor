@@ -1,0 +1,235 @@
+/* Body Styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  /* background-image: url(/images/tailor-3112165_1280.jpg); */
+}
+
+/* Header styling */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #263238 0%, #0f2027 100%);
+  color: white;
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 5%;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+/* Logo styling */
+.logo {
+  color: #f4d35e;
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* Navigation links styling */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a.active {
+  text-decoration: underline;
+  color: #f4d35e;
+}
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #172026;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+/* Container holding image and owner details */
+/* Container holding both images */
+.Aaru {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* Space between the left and right boxes */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 2rem;
+  /* background-color: #333; */
+  color: white;
+  padding: 1%;
+  text-align: center;
+  margin-top: 118px;
+}
+
+.hero-text {
+  margin-top: 100px;
+}
+/* Style for each image box */
+.image-box {
+  flex: 1;
+  /* background-color: #fff; */
+  padding: 20px;
+  margin: 20px;
+  height: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.image-box img {
+  height: 100%;
+  width: 50%;
+  margin-bottom: 15px;
+}
+.image-box h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+h3 {
+  font-size: 18px;
+  /* color: #333; You can change the color as needed */
+  margin: 5px 0;
+}
+.image-box p {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.image-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+/* footer section */
+footer {
+  background-color: black; /* Dark background */
+  color: white; /* White text */
+  text-align: center; /* Centered text */
+  padding: 10px 0; /* Padding */
+  width: 100%;
+  bottom: 0;
+}
+
+.footer-content {
+  margin-top: 35px; /* Space between sections */
+  display: ruby-text;
+}
+.footer-content h3 {
+  color: white;
+  font-size: 33px;
+}
+
+.socials {
+  list-style: none; /* Remove bullet points */
+  padding: 0; /* Remove padding */
+}
+
+.socials li {
+  display: inline; /* Display links inline */
+  margin: 0 15px; /* Space between links */
+}
+
+.socials img {
+  width: 30px; /* Set width for icons */
+  height: 30px; /* Set height for icons */
+  transition: transform 0.3s; /* Smooth transition for hover effect */
+}
+
+.socials img:hover {
+  transform: scale(1.1); /* Scale up on hover */
+}
+
+.footer-bottom {
+  margin-top: 10px; /* Space above copyright */
+}
+
+/* Media query for tablets and smaller devices */
+@media (max-width: 768px) {
+  .Aaru {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .image-box {
+    width: 80%;
+  }
+}
+
+/* Media query for mobile screens */
+@media (max-width: 480px) {
+  .image-box {
+    width: 100%;
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 1.5em;
+  }
+
+  h2 {
+    font-size: 1.2em;
+  }
+
+  h3 {
+    font-size: 1em;
+  }
+
+  p {
+    font-size: 0.9em;
+  }
+}

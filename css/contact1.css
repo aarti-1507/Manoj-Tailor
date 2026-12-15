@@ -1,0 +1,330 @@
+/* Body Styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  /* background-image: url(/images/tailor-3112165_1280.jpg); */
+}
+
+/* Header Styling */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #263238 0%, #0f2027 100%);
+  color: white;
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 5%;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+.logo {
+  color: #f4d35e;
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap; /* Allow navigation links to wrap on smaller screens */
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a.active {
+  text-decoration: underline;
+  color: #f4d35e;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #172026;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add shadow for visibility */
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+/* Aaru Section */
+.Aaru {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  margin-top: 109px;
+}
+
+.right-Aaru,
+.left-Aaru {
+  width: 100%; /* By default, full width for mobile */
+  text-align: center;
+}
+
+.right-Aaru {
+  color: white;
+  padding: 0px;
+}
+
+.left-Aaru {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+h2 {
+  margin: 0 0 0px 0;
+  font-size: 40px;
+  padding-bottom: 10px;
+  background-color: black;
+}
+
+p {
+  margin: 0;
+  line-height: 1.5;
+  font-size: 20px;
+}
+
+/* Container Styling */
+.info-icon-Aaru {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 37px;
+  max-width: 933px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* Each Icon Item Styling */
+.info-icon-item {
+  display: flex;
+  text-align: justify;
+  min-width: 250px;
+  padding: 20px;
+}
+
+.info-icon-item:hover {
+  transform: translateY(-10px);
+}
+
+/* Footer Styling */
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  width: 100%;
+  bottom: 0;
+}
+
+.footer-content {
+  margin-top: 35px;
+  display: ruby-text;
+}
+
+.footer-content h3 {
+  color: white;
+  font-size: 33px;
+}
+
+/* Social Media Icons */
+.socials {
+  list-style: none;
+  padding: 0;
+}
+
+.socials li {
+  display: inline;
+  margin: 0 15px;
+}
+
+.socials img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s;
+}
+
+.socials img:hover {
+  transform: scale(1.1);
+}
+
+.footer-bottom {
+  margin-top: 10px;
+}
+
+/* Additional Media Queries for Responsiveness */
+
+/* Mobile Styling */
+@media (max-width: 350px) {
+  /* Adjusting for very small screens */
+  .logo img {
+    max-height: 50px;
+    width: 100px;
+  }
+
+  .navbar {
+    /* flex-direction: column; */
+    padding: 1rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+
+  .Aaru {
+    flex-direction: column;
+    height: auto;
+    margin-top: 80px;
+  }
+
+  .left-Aaru,
+  .right-Aaru {
+    width: 100%;
+    text-align: center;
+    /* padding: 20px; */
+  }
+
+  .info-icon-Aaru {
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 20px;
+  }
+
+  .info-icon-item {
+    min-width: 100%; /* Each icon will take full width */
+    margin-bottom: 10px;
+  }
+
+  .footer-content h3 {
+    font-size: 28px;
+  }
+
+  .footer-bottom {
+    font-size: 14px;
+  }
+}
+
+/* Tablet Styling */
+@media (min-width: 350px) and (max-width: 768px) {
+  .navbar {
+    /* flex-direction: column; */
+    padding: 1rem;
+  }
+
+  .logo img {
+    max-height: 60px;
+    width: 120px;
+  }
+
+  .nav-links {
+    gap: 1.5rem;
+  }
+
+  .Aaru {
+    margin-top: 90px;
+  }
+
+  .left-Aaru,
+  .right-Aaru {
+    width: 100%;
+    text-align: center;
+  }
+
+  .info-icon-Aaru {
+    flex-direction: column;
+    padding: 16px 30px;
+  }
+
+  .info-icon-item {
+    min-width: 100%;
+  }
+
+  .footer-content h3 {
+    font-size: 30px;
+  }
+}
+
+/* Desktop Styling */
+@media (min-width: 769px) {
+  .navbar {
+    flex-direction: row;
+  }
+
+  .logo img {
+    max-height: 72px;
+    width: 145px;
+  }
+
+  .Aaru {
+    flex-direction: row;
+    height: 720px;
+  }
+
+  .left-Aaru,
+  .right-Aaru {
+    width: 50%;
+  }
+
+  .info-icon-Aaru {
+    flex-wrap: nowrap;
+    max-width: 933px;
+  }
+
+  .footer-content h3 {
+    font-size: 33px;
+  }
+}

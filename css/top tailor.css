@@ -1,0 +1,358 @@
+/* General Styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  /* background-image: url(/images/tailor-3112165_1280.jpg); */
+}
+
+/* Header styling */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #263238 0%, #0f2027 100%);
+  color: white;
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 5%;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+/* Logo styling */
+.logo {
+  color: #f4d35e;
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* Navigation links styling */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a.active {
+  text-decoration: underline;
+  color: #f4d35e;
+}
+/* Section Heading Adjustments */
+.section-heading {
+  text-align: center;
+  margin-left: 3.5rem;
+  margin-top: 134px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-top: 109px;
+}
+
+/* Container for the cards */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem; /* Ensure there is padding on the sides for smaller screens */
+}
+
+/* Card styling */
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Card title */
+.card h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Card description */
+.card p {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Main container for the "Our Design Process" section */
+.design-process-section {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+
+/* Paragraph Style */
+.section-paragraph {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Container for Icons and Details */
+.icons-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Each Icon's container */
+.icon-card {
+  width: 25%;
+  text-align: center;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Image styling inside the card */
+.icon-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* Title under Icon */
+.icon-card h4 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Description under Icon */
+.icon-card p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Hover effect for icon cards */
+.icon-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Footer section */
+footer {
+  margin-top: 10px;
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  width: 100%;
+  position: relative;
+  bottom: 0;
+  margin-top: 10px;
+}
+
+.footer-content {
+  margin-top: 35px;
+  display: ruby-text;
+}
+
+.footer-content h3 {
+  color: white;
+  font-size: 33px;
+}
+
+.socials {
+  list-style: none;
+  padding: 0;
+}
+
+.socials li {
+  display: inline;
+  margin: 0 15px;
+}
+
+.socials img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s;
+}
+
+.socials img:hover {
+  transform: scale(1.1);
+}
+
+.footer-bottom p {
+  margin-top: 10px;
+  color: white;
+}
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .logo img {
+    max-height: 50px;
+    width: 100px;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr; /* 1 card per row */
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .section-heading {
+    font-size: 2rem;
+    margin-top: 56px;
+    margin-left: 0;
+  }
+
+  .section-paragraph {
+    font-size: 1rem;
+    margin: 20px auto;
+  }
+
+  .icons-container {
+    gap: 10px;
+  }
+
+  .icon-card {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  footer {
+    padding: 20px;
+  }
+
+  .footer-content h3 {
+    font-size: 28px;
+  }
+}
+
+/* Extra Small Devices (up to 350px) */
+@media (max-width: 350px) {
+  .navbar {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .logo img {
+    max-height: 40px;
+    width: 90px;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    /* padding: 0 10px; */
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .section-heading {
+    font-size: 1.8rem;
+    margin-top: 100px;
+  }
+
+  .section-paragraph {
+    font-size: 1rem;
+    margin: 20px auto;
+  }
+
+  .icons-container {
+    gap: 8px;
+  }
+
+  .footer-content h3 {
+    font-size: 24px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+  }
+}

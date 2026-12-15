@@ -1,0 +1,229 @@
+/* General Styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  /* background-image: url(/images/tailor-3112165_1280.jpg); */
+}
+
+/* Header styling */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #263238 0%, #0f2027 100%);
+  color: white;
+  z-index: 10;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 5%;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+/* Logo styling */
+.logo {
+  color: #f4d35e;
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* Navigation links styling */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a.active  {
+  text-decoration: underline;
+  color: #f4d35e;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #172026;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+/* Main container for the "we do " section */
+.we-do-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  margin-top: 70px;
+}
+/* Container for Icons and Details */
+.icon-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+/* Main container for the "Our Design Process" section */
+.design-process-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+}
+
+/* Heading Style */
+.section-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Paragraph Style */
+.section-paragraph {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Container for Icons and Details */
+.icons-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Each Icon's container */
+.icon-card {
+  width: 35%;
+  text-align: center;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Image styling inside the card */
+.icon-card img {
+  width: 60px; /* Set the width of the image */
+  height: 60px; /* Set the height of the image */
+  object-fit: contain; /* Make sure the image maintains its aspect ratio */
+  margin-bottom: 15px;
+}
+
+/* Title under Icon */
+.icon-card h4 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Description under Icon */
+.icon-card p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Hover effect for icon cards */
+.icon-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* footer section */
+footer {
+  background-color: black; /* Dark background */
+  color: white; /* White text */
+  text-align: center; /* Centered text */
+  padding: 10px 0; /* Padding */
+  width: 100%;
+  bottom: 0;
+}
+
+.footer-content {
+  margin-top: 35px; /* Space between sections */
+  display: ruby-text;
+}
+.footer-content h3 {
+  color: white;
+  font-size: 33px;
+}
+
+.socials {
+  list-style: none; /* Remove bullet points */
+  padding: 0; /* Remove padding */
+}
+
+.socials li {
+  display: inline; /* Display links inline */
+  margin: 0 15px; /* Space between links */
+}
+
+.socials img {
+  width: 30px; /* Set width for icons */
+  height: 30px; /* Set height for icons */
+  transition: transform 0.3s; /* Smooth transition for hover effect */
+}
+
+.socials img:hover {
+  transform: scale(1.1); /* Scale up on hover */
+}
+
+.footer-bottom {
+  margin-top: 10px; /* Space above copyright */
+}
