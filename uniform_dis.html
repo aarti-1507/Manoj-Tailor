@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Page</title>
+    <style>
+      /* General Styling */
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+      }
+
+      /* Header styling */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(135deg, #263238 0%, #0f2027 100%);
+        color: white;
+        z-index: 10;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Navbar styling */
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.1rem 5%;
+        font-weight: bold;
+      }
+
+      /* Logo styling */
+      .logo {
+        color: #f4d35e;
+        font-family: Georgia, serif;
+        font-size: 1.45rem;
+        white-space: nowrap;
+      }
+
+      /* Navigation links styling */
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 2rem;
+      }
+
+      .nav-links li {
+        margin: 0;
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+      }
+      .nav-links a.active {
+        text-decoration: underline;
+        color: #f4d35e;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 20px auto;
+        padding: 20px;
+        background: #fff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        margin-top: 109px;
+      }
+      .header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        justify-content: space-between;
+      }
+
+      .header .back-btn {
+        text-decoration: none;
+        color: #333;
+        background: #ddd;
+        padding: 8px 12px;
+        border-radius: 5px;
+      }
+
+      .header .back-btn:hover {
+        background: #bbb;
+      }
+
+      .header h1 {
+        font-size: 24px;
+        margin: 0;
+        text-align: center;
+        flex-grow: 1;
+      }
+
+      .product-header {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .product-header img {
+        width: 100%;
+        max-width: 300px;
+        border-radius: 8px;
+      }
+
+      .product-details {
+        flex-grow: 1;
+      }
+
+      .product-details h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+      }
+
+      .product-details .price {
+        font-size: 20px;
+        color: #e74c3c;
+        margin-bottom: 10px;
+      }
+
+      .product-details .status {
+        color: #888;
+        margin-bottom: 15px;
+      }
+
+      .product-details .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        margin-right: 10px;
+        background: #333;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+      }
+
+      .product-details .btn:hover {
+        background: #555;
+      }
+
+      .product-specifications {
+        margin-top: 20px;
+      }
+
+      .product-specifications h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+
+      .spec-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .spec-table th,
+      .spec-table td {
+        text-align: left;
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .delivery-info {
+        margin-top: 20px;
+        padding: 15px;
+        background: #333;
+        color: #fff;
+        border-radius: 8px;
+        text-align: center;
+      }
+
+      .image-section {
+        margin-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .image-section img {
+        width: 100%;
+        max-width: 400px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      .image-section h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+
+      .pagination {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+      }
+
+      .pagination a {
+        text-decoration: none;
+        color: #fff;
+        background: #333;
+        padding: 10px 20px;
+        border-radius: 5px;
+      }
+
+      .pagination a:hover {
+        background: #555;
+      }
+
+      @media (max-width: 768px) {
+        .product-header {
+          flex-direction: column;
+        }
+
+        .header h1 {
+          font-size: 20px;
+        }
+
+        .image-section {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navigation Bar -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">Manoj Tailor</div>
+        <ul class="nav-links">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="service.html">SERVICES</a></li>
+          <li><a href="we make.html" class="active">WE-MAKE</a></li>
+          <li><a href="measurement.html">MEASUREMENT'S</a></li>
+          <li><a href="Top Tailor's.html">TOP-TAILOR'S</a></li>
+          <li><a href="About.html">ABOUT US</a></li>
+          <li><a href="contact1.html">CONTACT US</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="container">
+      <div class="header">
+        <a href="uniform.html" class="back-btn">Back</a>
+        <h1>Description For Uniform</h1>
+      </div>
+
+      <div class="product-header">
+        <img src="images/uniforms/NCC uniform.jpg" alt="Product Image" />
+        <div class="product-details">
+          <h1>NCC Uniform</h1>
+          <p class="price">&#8377; 900</p>
+          <!-- <p>Cloth Length</p> -->
+          <h1>Cloth Length</h1>
+          <table class="spec-table">
+            <tr>
+              <th>For Men</th>
+              <td>3 Meter</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="product-specifications">
+        <h3>Measurements Details Which We Need To Make a Perfect Product</h3>
+        <table class="spec-table">
+          <tr>
+            <th>Chest</th>
+            <td>Measure around the fullest part of the chest.</td>
+          </tr>
+
+          <tr>
+            <th>Waist</th>
+            <td>Measure at the natural waistline.</td>
+          </tr>
+
+          <tr>
+            <th>Shoulder Width</th>
+            <td>
+              Measure from one shoulder bone to the other across the back.
+            </td>
+          </tr>
+
+          <tr>
+            <th>Sleeve Length</th>
+            <td>From the shoulder seam to the wrist bone.</td>
+          </tr>
+
+          <tr>
+            <th>Armhole</th>
+            <td>Measure around the shoulder joint.</td>
+          </tr>
+
+          <tr>
+            <th>Bicep</th>
+            <td>Measure around the widest part of the upper arm.</td>
+          </tr>
+
+          <tr>
+            <th>Neck Circumference</th>
+            <td>For collar fitting.</td>
+          </tr>
+
+          <tr>
+            <th>Shirt/Tunic Length</th>
+            <td>
+              From the shoulder to the desired length (e.g., waist or hip
+              level).
+            </td>
+          </tr>
+
+          <tr>
+            <th>Waist</th>
+            <td>Measure around the waistline where the trousers will sit.</td>
+          </tr>
+
+          <tr>
+            <th>Hips</th>
+            <td>Measure around the fullest part of the hips.</td>
+          </tr>
+
+          <tr>
+            <th>Thigh</th>
+            <td>Measure around the widest part of the thigh.</td>
+          </tr>
+
+          <tr>
+            <th>Inseam</th>
+            <td>Measure from the crotch to the ankle.</td>
+          </tr>
+
+          <tr>
+            <th>Outseam</th>
+            <td>Measure from the waist to the ankle.</td>
+          </tr>
+
+          <tr>
+            <th>Bottom Width</th>
+            <td>The circumference of the trouser opening at the ankle.</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="delivery-info">
+        <h3>BEYOND BORDERS</h3>
+        <p>Good Stitching | Perfect Fittings | Good Tailors Team</p>
+        <p>
+          All-Inclusive Prices | 2-4 Days Delivery Time | 100% Authentic
+          Products
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

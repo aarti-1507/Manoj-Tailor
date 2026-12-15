@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navbar</title>
+   <style>
+    /* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* Navbar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #263238 0%, #0f2027 100%);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo a img {
+    width: 120px; /* Adjust logo size */
+    height: auto;
+    background-color: white;
+}
+
+.navbar .nav-links {
+    display: flex;
+    list-style-type: none;
+}
+
+.navbar .nav-links li {
+    margin: 0 15px;
+}
+
+.navbar .nav-links a {
+    color: white;
+    font-size: 1rem;
+    padding: 10px;
+    transition: background-color 0.3s;
+}
+
+.navbar .nav-links a:hover {
+    background-color: #575757;
+    color: white;
+}
+
+/* Hamburger Styles */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    width: 25px;
+    height: 25px;
+    justify-content: space-between;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+}
+
+/* Close Button */
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    .navbar .nav-links {
+        display: none;
+        width: 66%;
+        position: absolute;
+        top: -11px;
+        left: 105px;
+        background-color: white;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar .nav-links.active {
+        display: flex;
+    }
+
+    .navbar .hamburger {
+        display: flex;
+    }
+
+    .navbar .nav-links li {
+        margin: 10px 0;
+    }
+
+    .navbar .nav-links a {
+        font-size: 1.2rem;
+    }
+
+    .close-btn {
+        display: block;
+    }
+}
+
+   </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                Manoj Tailor
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#services">What We Do</a></li>
+                <li><a href="#about">Top Tailors</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <script >
+     // Toggle navbar menu on mobile
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("navLinks");
+const closeBtn = document.createElement("div"); // Create a close button dynamically
+
+// Add close button
+closeBtn.classList.add("close-btn");
+closeBtn.innerHTML = "&times;"; // HTML entity for the "X"
+closeBtn.style.display = "none"; // Initially hide the close button
+navLinks.appendChild(closeBtn); // Add it inside the navLinks
+
+// Handle hamburger menu toggle
+hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+
+    // Show the close button only when the menu is active
+    if (navLinks.classList.contains("active")) {
+        closeBtn.style.display = "block"; // Show close button
+    } else {
+        closeBtn.style.display = "none"; // Hide close button
+    }
+});
+
+// Close the menu when the close button is clicked
+closeBtn.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    closeBtn.style.display = "none"; // Hide close button when menu is closed
+});
+
+
+    </script>
+</body>
+</html>

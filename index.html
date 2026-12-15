@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manoj Tailor's</title>
+    <!-- <link rel="stylesheet" href="/css/index.css">  -->
+    <style>
+      /* Body Styling */
+      body {
+        margin: 0;
+        font-family: "Trebuchet MS", sans-serif;
+        background: linear-gradient(135deg, #f4d35e 0%, #ee964b 48%, #d1495b 100%);
+        /* background-image: url(/images/tailor-3112165_1280.jpg); */
+      }
+
+      /* Header styling */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(135deg, #263238 0%, #0f2027 100%);
+        color: white;
+        z-index: 10;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Navbar styling */
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.1rem 5%;
+        font-weight: bold;
+        letter-spacing: 0.08em;
+        font-family: "Trebuchet MS", sans-serif;
+      }
+
+      /* Logo styling */
+      .logo {
+        color: #f4d35e;
+        font-family: Georgia, serif;
+        font-size: 1.45rem;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+      }
+
+      /* Navigation links styling */
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 2rem;
+      }
+
+      .nav-links li {
+        margin: 0;
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: color 0.2s ease;
+      }
+
+      .nav-links a.active {
+        text-decoration: underline;
+        color: #f4d35e;
+      }
+
+      /* Hamburger Menu */
+      .hamburger {
+        display: none;
+        font-size: 30px;
+        color: white;
+        cursor: pointer;
+      }
+
+      /* Responsive Navbar */
+      @media (max-width: 768px) {
+        .nav-links {
+          display: none;
+          flex-direction: column;
+          background: #172026;
+          position: absolute;
+          top: 60px;
+          left: 0;
+          width: 100%;
+          text-align: center;
+          padding: 10px 0;
+        }
+
+        .nav-links.active {
+          display: flex;
+        }
+
+        .nav-links li {
+          margin: 10px 0;
+        }
+
+        .hamburger {
+          display: block;
+        }
+      }
+
+      .starting-img img {
+        width: 100%;
+        height: 650px;
+        object-fit: cover;
+        filter: saturate(0.85) contrast(1.05);
+      }
+
+      /* Section Layout */
+      .Aarti {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 50px 5%;
+        background: linear-gradient(135deg, #f4d35e 0%, #ee964b 48%, #d1495b 100%);
+      }
+
+      .Aarti-left,
+      .specification-right {
+        flex: 1;
+        padding: 20px;
+        background: rgba(255, 248, 231, 0.88);
+        border-left: 5px solid #264653;
+        box-shadow: 0 14px 30px rgba(38, 70, 83, 0.14);
+      }
+
+      .Aarti-left h2,
+      .specification-right h2 {
+        font-family: "Playfair Display", serif;
+        text-transform: uppercase;
+        font-size: 32px;
+        color: #264653;
+        letter-spacing: 0.04em;
+      }
+
+      .Aarti-left p,
+      .specification-right ul li {
+        font-size: 18px;
+        color: #3f4a4c;
+        line-height: 1.7;
+        font-weight: 500;
+      }
+
+      .Aarti-right img,
+      .specification-left img {
+        margin-left: 3px;
+        width: 100%;
+        max-height: 400px;
+        object-fit: cover;
+        border-radius: 10px;
+        box-shadow: 0 14px 28px rgba(38, 70, 83, 0.22);
+      }
+
+      footer {
+        background: #172026;
+        color: white; /* White text */
+        text-align: center; /* Centered text */
+        padding: 10px 0; /* Padding */
+        width: 100%;
+        bottom: 0;
+      }
+
+      .footer-content {
+        margin-top: 35px; /* Space between sections */
+        display: ruby-text;
+      }
+      .footer-content h3 {
+        color: #f4d35e;
+        font-size: 33px;
+      }
+
+      .socials {
+        list-style: none; /* Remove bullet points */
+        padding: 0; /* Remove padding */
+      }
+
+      .socials li {
+        display: inline; /* Display links inline */
+        margin: 0 15px; /* Space between links */
+      }
+
+      .socials img {
+        width: 30px; /* Set width for icons */
+        height: 30px; /* Set height for icons */
+        transition: transform 0.3s; /* Smooth transition for hover effect */
+      }
+
+      .socials img:hover {
+        transform: scale(1.1); /* Scale up on hover */
+      }
+
+      .footer-bottom {
+        margin-top: 10px; /* Space above copyright */
+      }
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .starting-img img {
+          height: 300px;
+        }
+
+        .Aarti {
+          flex-direction: column;
+          text-align: center;
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          Manoj Tailor
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">HOME</a></li>
+          <li><a href="service.html">SERVICES</a></li>
+          <li><a href="we make.html" >WE-MAKE</a></li>
+          <li><a href="measurement.html">MEASUREMENT'S</a></li>
+          <li><a href="Top Tailor's.html">TOP-TAILOR'S</a></li>
+          <li><a href="About.html">ABOUT US</a></li>
+          <li><a href="contact1.html">CONTACT US</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+      </nav>
+    </header>
+    <!-- Hero Section -->
+    <div class="starting-img">
+      <img src="./images/tailor_tools_image.jpg" alt="Main Image" />
+    </div>
+
+    <!-- Section 1 -->
+    <section class="Aarti">
+      <div class="Aarti-left">
+        <h2>Welcome to Manoj Tailors</h2>
+        <p>
+          "At Manoj Tailors, we don’t just craft clothes; we create experiences.
+          With years of expertise and a passion for precision, we specialize in
+          custom-made garments that fit like a dream and elevate your style.
+          Here's what sets us apart:
+        </p>
+        <h3>Unmatched Craftsmanship</h3>
+        <p>
+          Every stitch is a testament to our dedication. Our skilled artisans
+          blend traditional techniques with modern trends to ensure flawless
+          finishes that exceed expectations.
+        </p>
+        <h3>On-Time Delivery</h3>
+        <p>
+          We respect your time as much as we value quality. Our team is
+          committed to delivering your perfectly tailored outfit right when you
+          need it.
+        </p>
+      </div>
+      <div class="Aarti-right">
+        <img src="./images/bg9.jpeg.jpg" alt="Tailoring Image" />
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="Aarti">
+      <div class="specification-left">
+        <img src="./images/ttt.jpg" alt="Tailor Specification Image" />
+      </div>
+      <div class="specification-right">
+        <h2>Our Tailoring Specifications</h2>
+        <ul>
+          <li>Custom tailoring for men</li>
+          <li>Fabric selection based on your preference</li>
+          <li>Expert alterations and adjustments</li>
+          <li>Affordable and premium stitching</li>
+          <li>Fast turnaround times</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- footer section -->
+    <footer>
+      <div class="footer-content">
+        <h3>Follow Us</h3>
+        <ul class="socials">
+          <li>
+            <a
+              href="https://www.facebook.com/profile.php?id=61573450436704"
+              target="_blank"
+            >
+              <img src="./images/facebook.png" alt="Facebook"
+            /></a>
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/manojtailor13?igsh=MXYxYXZ5Yzk1N3A2dw=="
+              target="_blank"
+            >
+              <img src="./images/instagram.png" alt="Instagram"
+            /></a>
+          </li>
+          <li>
+            <a
+              href="https://x.com/manoj17232?t=Qjv1C5sKPGDM712tJSlfqQ&s=09"
+              target="_blank"
+            >
+              <img src="./images/twitter.png" alt="Twitter"
+            /></a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Manoj Tailor's Shop. All rights reserved.</p>
+      </div>
+    </footer>
+    <!-- JavaScript for Toggle Navbar -->
+    <script>
+      function toggleMenu() {
+        document.querySelector(".nav-links").classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
